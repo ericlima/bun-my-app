@@ -1,0 +1,8 @@
+### Teste Tracker API
+POST http://localhost:3000/track
+Content-Type: application/json
+
+{
+  "email": "user@example.com",
+  "created_at": "2026-05-25T12:00:00Z"
+}
